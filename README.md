@@ -1,14 +1,4 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/DigitalBullSoftware/.github/main/logo.png" alt="Digital Bull" width="360">
-</p>
 
-<h3 align="center">We take your project by the horns.</h3>
-
-<p align="center">
-  Apps, websites and custom software, from idea to launch.
-</p>
-
----
 
 ## About us
 
