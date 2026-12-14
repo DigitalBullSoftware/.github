@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.png" alt="Digital Bull" width="360">
+  <img src="https://raw.githubusercontent.com/DigitalBullSoftware/.github/main/profile/logo.png" alt="Digital Bull" width="360">
 </p>
 
 <h3 align="center">We take your project by the horns.</h3>
