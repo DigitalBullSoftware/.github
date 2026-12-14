@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/DigitalBullSoftware/.github/main/profile/logo.png" alt="Digital Bull" width="360">
+  <img src="https://raw.githubusercontent.com/DigitalBullSoftware/.github/main/logo.png" alt="Digital Bull" width="360">
 </p>
 
 <h3 align="center">We take your project by the horns.</h3>
@@ -52,4 +52,4 @@ Have an idea for an app, a website or any software project? Let's talk.
 
 - [Join the discussion](https://github.com/DigitalBullSoftware/Discussions)
 - [LinkedIn](https://www.linkedin.com/company/digitalbullsoftware/)
-- Email: [digitalbullsoftware@gmail.com]
+- [digitalbullsoftware@gmail.com](mailto:digitalbullsoftware@gmail.com)
